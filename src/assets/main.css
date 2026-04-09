@@ -107,6 +107,14 @@ body {
   transition: background 0.25s, color 0.2s;
 }
 
+/* 工作区页面：白色底，配合 main-content 的 bg-secondary 形成侧边栏分隔线效果 */
+.page {
+  background: var(--bg);
+  min-height: calc(100vh - 12px);
+  flex: 1;
+  border-radius: 12px 0 0 0;
+}
+
 /* Toast */
 .toast-container {
   position: fixed;

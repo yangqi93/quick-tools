@@ -315,5 +315,7 @@ function isActive(path) {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+  padding: 12px 0 0 8px;
+  background: var(--bg-secondary);
 }
 </style>
